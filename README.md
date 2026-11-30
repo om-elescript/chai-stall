@@ -13,3 +13,4 @@ A menu website for a local chai stall.
 - Cold coffee: Rs. 50
 - Sweet lassi: Rs. 35
 - Badam milk (hot): Rs. 45
+- Tea timings: 7 AM - 11 AM, 4 PM - 9 PM
