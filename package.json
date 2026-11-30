@@ -1,0 +1,9 @@
+{
+  "name": "chai-stall",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "node --check test/menu.test.js",
+    "test": "node --test",
+    "build": "mkdir -p dist && cp README.md dist/index.md"
+  }
+}
