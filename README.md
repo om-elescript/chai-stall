@@ -2,7 +2,7 @@
 A menu website for a local chai stall.
 
 ## Menu
-- Cutting chai: Rs. 20
+- Cutting chai: Rs. 22
 - Masala chai: Rs. 25
 
 ## Info
