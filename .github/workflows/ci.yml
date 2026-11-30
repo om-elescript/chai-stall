@@ -29,7 +29,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: mkdir -p dist && npm run build | tee dist/build.log
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dist-bundle
           path: dist/
