@@ -4,6 +4,7 @@ A menu website for a local chai stall.
 ## Menu
 - Cutting chai: Rs. 26
 - Masala chai: Rs. 25
+- Elaichi chai: Rs. 30
 
 ## Info
 - Location: Kolhapur
