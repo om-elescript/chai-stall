@@ -1,0 +1,10 @@
+name: Bug report
+description: Something in Chai Stall is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong, and where?
+    validations:
+      required: true
