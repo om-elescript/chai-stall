@@ -12,4 +12,4 @@ A menu website for a local chai stall.
 - Student discount: 10%
 - Cold coffee: Rs. 50
 - Sweet lassi: Rs. 35
-- Badam milk: Rs. 45
+- Badam milk (hot): Rs. 45
