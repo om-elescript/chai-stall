@@ -7,4 +7,4 @@
 ```bash
 npm install
 npm test
-```
+```Sold out items are hidden from ordering.
